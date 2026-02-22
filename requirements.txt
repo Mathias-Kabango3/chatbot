@@ -1,0 +1,23 @@
+# Medical QA Assistant - Requirements
+# ===================================
+
+# Core ML frameworks
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+
+# Parameter-efficient fine-tuning
+peft>=0.7.0
+
+# Quantization (for GPU inference)
+bitsandbytes>=0.41.0
+
+# Web interface
+gradio>=4.0.0
+
+# Tokenization
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Optional: For CPU-only deployment, you can comment out bitsandbytes
+# and the model will run without quantization (slower but works)

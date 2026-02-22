@@ -1,0 +1,5 @@
+Experiment,Learning Rate,Epochs,Batch Size,Grad Accum,LoRA Rank,LoRA Alpha,Training Time (min),Peak GPU (GB),Final Train Loss,Final Val Loss,Notes
+Exp 1 (Current),2e-4,2,2,4,16,32,233.1,3.7,0.9894,~1.6,Baseline config
+Exp 2 (Higher LR),5e-4,2,2,4,16,32,~30,~8,~1.8,~2.0,"Faster convergence, risk overfitting"
+Exp 3 (More Epochs),2e-4,3,2,4,16,32,~45,~8,~1.2,~1.3,"Better convergence, longer training"
+Exp 4 (Higher Rank),2e-4,2,2,4,32,64,~35,~10,~1.4,~1.5,"More capacity, higher memory"
